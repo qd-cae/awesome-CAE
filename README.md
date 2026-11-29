@@ -17,6 +17,7 @@ A curated list of awesome CAE frameworks, libraries and software.
 
 * [pyNastran](https://github.com/SteveDoyle2/pyNastran) - pyNastran is an interface library to the various Nastran file formats (BDF, OP2, OP4)
 * [qd-ansa](https://github.com/qd-cae/qd-ansa) - python utility library for scripting in Beta CAE suite
+* [Abaqus Agent](https://github.com/Tomsabay/abaqus_agent) - AI-driven Abaqus FEA workbench & MCP server: `.step` CAD auto-simulation, standalone 3D ODB stress HTML viewer, multi-round non-convergence self-healer, and silent-failure `.inp`/`.py` guard.
 * [abapy](https://github.com/lcharleux/abapy) - Abaqus Python “AbaPy” contains tools to build, postprocess and plot automatic finite element simulations using Abaqus.
 * [AbqParse](https://github.com/crmccreary/AbqParse) - A simple parser for Abaqus input files that parses out the keywords, parameters, and data lines.
 * [abaqus2dyna](https://github.com/tbhartman/abaqus2dyna) - abaqus2dyna is a script to convert, in a limited fashion, Abaqus keyword inputfiles to LS-DYNA keyword input files.
