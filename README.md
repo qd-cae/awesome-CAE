@@ -82,6 +82,7 @@ A curated list of awesome CAE frameworks, libraries and software.
 * [glue](https://github.com/glue-viz/glue) - Glue is a python project to link visualizations of scientific datasets across many files.
 * [Simright Viewer](https://www.simright.com/apps/simright-viewer) - Simright Viewer is a Web-based viewer for CAD/CAE models. It can also be used to create a 3D snapshot URL for sharing. 
 * [dynareadout](https://github.com/PucklaJ/dynareadout) - A C/C++/Python library for reading binary LS-DYNA result files (binout, d3plot) with a focus on performance and memory usage.
+* [grid-convergence-index](https://github.com/sharifpr-ir/grid-convergence-index) - MATLAB function and Python script for mesh studies: observed order of accuracy, extrapolated value and grid convergence index (GCI) from three grids.
 
 --------------
 # Optimization
